@@ -23,7 +23,7 @@ public partial class SupportWindow : Wpf.Ui.Controls.FluentWindow
 {
     /// <summary>Set this to the real donation link when there is one. Empty leaves the donate
     /// button disabled and says so underneath it.</summary>
-    private const string DonationUrl = "";
+    private const string DonationUrl = "https://p.redotpay.com/m/pIooO3peS0";
 
     private const string ProjectUrl = "https://github.com/KiraiEEE/Tarjem";
 
@@ -45,8 +45,10 @@ public partial class SupportWindow : Wpf.Ui.Controls.FluentWindow
 
         DonateButton.IsEnabled = hasDonationLink;
         DonateNote.Text = hasDonationLink
-            ? "Opens in your browser. Any amount, once - never a subscription."
+            ? "Opens in your browser. Any amount, once - never a subscription. Completely optional."
             : "Payment methods aren't available right now.";
+
+        QrPanel.Visibility = hasDonationLink ? Visibility.Visible : Visibility.Collapsed;
 
         OtherWaysHeader.Text = hasDonationLink ? "Other ways to help" : "If you'd like to help";
 

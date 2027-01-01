@@ -65,6 +65,7 @@
   <ItemGroup>
     <Resource Include="Assets\icon.ico" />
     <Resource Include="Assets\sparkling-star.png" />
+    <Resource Include="Assets\redotpay-qr.png" />
     <!-- Bundled so Arabic renders in a real Arabic typeface on every machine rather than in
          whatever the system happens to fall back to. See Services/UiFonts.cs. -->
     <Resource Include="Assets\Fonts\*.ttf" />
